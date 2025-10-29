@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0ea5a1"/>
+      <stop offset="100%" stop-color="#0f766e"/>
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="32" fill="#f0fbfa"/>
+  <g fill="none" stroke="url(#g)" stroke-width="10">
+    <path d="M70,40 C110,100 146,156 186,216"/>
+    <path d="M186,40 C146,100 110,156 70,216"/>
+  </g>
+  <g stroke="#0ea5a1" stroke-width="4">
+    <line x1="92" y1="84" x2="164" y2="84"/>
+    <line x1="92" y1="124" x2="164" y2="124"/>
+    <line x1="92" y1="164" x2="164" y2="164"/>
+  </g>
+  <text x="128" y="242" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="20" fill="#0f766e">Peace of Mind DNA</text>
+</svg>
